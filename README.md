@@ -102,6 +102,11 @@ Add a `LanguagePack` in [`apacik/languages.py`](apacik/languages.py) with the
 local synonyms and the words that signal an *amount* or a *date*. No code changes.
 See `CONTRIBUTING.md`.
 
+## Pitch / supporting materials
+
+A short overview deck is in [`docs/Apacik_Pitch.pdf`](docs/Apacik_Pitch.pdf):
+the problem, the offline + multilingual approach, a working demo, and the roadmap.
+
 ## Heritage
 
 The core parsing and retrieval techniques were built and battle-tested by the
