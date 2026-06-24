@@ -1,0 +1,2 @@
+# Development / test dependencies only (not needed to run Apaçık).
+pytest>=7.0

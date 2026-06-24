@@ -1,0 +1,5 @@
+# Apaçık core has ZERO third-party runtime dependencies — by design.
+# It runs on the Python standard library alone so it works on cheap, offline
+# hardware. Optional natural-language answers use a LOCAL model via Ollama
+# (https://ollama.com), which is a separate, optional install — no Python
+# package needed (the engine talks to localhost over the standard library).

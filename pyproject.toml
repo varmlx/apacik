@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apacik"
+version = "0.1.0"
+description = "Offline, multilingual assistant for understanding official documents."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Melih Keçeli" }]
+keywords = ["offline", "privacy", "document-qa", "multilingual", "turkish", "open-source"]
+dependencies = []  # core is standard-library only, by design
+
+[project.urls]
+Homepage = "https://github.com/melihkeceli/apacik"
+Issues = "https://github.com/melihkeceli/apacik/issues"
+
+[project.scripts]
+apacik = "apacik.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools]
+packages = ["apacik"]

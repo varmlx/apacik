@@ -1,0 +1,31 @@
+T.C.
+GELİR İDARESİ BAŞKANLIĞI
+ÖRNEK VERGİ DAİRESİ MÜDÜRLÜĞÜ
+
+VERGİ / CEZA İHBARNAMESİ
+(ÖRNEK BELGE — TAMAMEN ANONİM, GERÇEK KİŞİ VEYA VERİ İÇERMEZ)
+
+Mükellef Adı Soyadı : A. YILMAZ
+Vergi Kimlik No     : 1234567890
+Dönem               : 2025 / Yıllık
+Tebliğ Tarihi       : 15.03.2026
+
+Sayın mükellefimiz,
+Aşağıda dökümü verilen vergi ve cezalarınız adınıza tahakkuk etmiştir.
+Tahakkuk eden tutarların son ödeme tarihine kadar ödenmesi gerekmektedir.
+
+| Açıklama             | Tahakkuk Eden (TL) | Gecikme Faizi (TL) | Toplam (TL) |
+| -------------------- | ------------------ | ------------------ | ----------- |
+| Gelir Vergisi        | 12.450,00          | 1.245,00           | 13.695,00   |
+| Damga Vergisi        | 350,75             | 35,10              | 385,85      |
+| Vergi Ziyaı Cezası   | 6.225,00           | 0,00               | 6.225,00    |
+| GENEL TOPLAM         | 19.025,75          | 1.280,10           | 20.305,85   |
+
+Son Ödeme Tarihi : 30.04.2026
+Ödeme Kanalları  : Anlaşmalı bankalar, PTT şubeleri ve GİB internet vergi dairesi
+                   üzerinden ödeme yapılabilir.
+
+İtiraz hakkı:
+Bu ihbarnameye karşı, tebliğ tarihinden itibaren 30 gün içinde yetkili
+vergi mahkemesinde dava açabilirsiniz. Süresi içinde dava açılmaması
+hâlinde tahakkuk kesinleşir.
